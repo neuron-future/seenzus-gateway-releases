@@ -1,0 +1,4 @@
+2fea43b25c9cc923e19ec63d5def4a219a0ca291fb17c05aeefdfcd11649abb6  seenzus-gateway-0.3.2-darwin-arm64.zip
+23706a8837a5bb423b855b43c9b5f2503ecd443c52ecbde30819dd07ba2149c2  seenzus-gateway-0.3.2-linux-amd64.zip
+0d01d57d73a53fbd327ba7718864944870041fa1401ddbe12fd0d2fa08630034  seenzus-gateway-0.3.2-linux-arm64.zip
+5fff0bde7e56662844fbbb288d079b7675e6474bcf35eeefcd8eadf6134d60bd  seenzus-gateway-0.3.2-windows-amd64.zip
