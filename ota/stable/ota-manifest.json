@@ -1,28 +1,28 @@
 {
   "channel": "stable",
-  "engine_image": "ghcr.io/neuron-future/seenzus-gateway-engine@sha256:426a0bd5031d2d18d02abfe7f6d46b3ee52771fb694b69b9091e3a93cf9b118c",
-  "notes_url": "https://github.com/neuron-future/seenzus-gateway-releases/releases/tag/v0.3.2",
+  "engine_image": "ghcr.io/neuron-future/seenzus-gateway-engine@sha256:0de7447e62ad29703783e8beb7f2280e1f7fb2f451142269a8fd231c7556facc",
+  "notes_url": "https://github.com/neuron-future/seenzus-gateway-releases/releases/tag/v0.3.4",
   "targets": {
     "darwin-arm64": {
-      "sha256": "1852318dd627ddb6f05f342e163c13e6fe7a797c8cf5c816547bb16f41f11009",
-      "size": 12271586,
-      "url": "https://neuron-future.github.io/seenzus-gateway-releases/ota/stable/v0.3.2/1852318dd627ddb6f05f342e163c13e6fe7a797c8cf5c816547bb16f41f11009/seenzus-gateway-darwin-arm64"
+      "sha256": "428ee79fd93ba499060015dd5af7240dd77de7e83a21819c3bf677837a6c6706",
+      "size": 12539586,
+      "url": "https://neuron-future.github.io/seenzus-gateway-releases/ota/stable/v0.3.4/428ee79fd93ba499060015dd5af7240dd77de7e83a21819c3bf677837a6c6706/seenzus-gateway-darwin-arm64"
     },
     "linux-amd64": {
-      "sha256": "296b2e91b33f79b2904b1cc601d64b11ef7f530eba8e22510702775a40aaaf4d",
-      "size": 13017248,
-      "url": "https://neuron-future.github.io/seenzus-gateway-releases/ota/stable/v0.3.2/296b2e91b33f79b2904b1cc601d64b11ef7f530eba8e22510702775a40aaaf4d/seenzus-gateway-linux-amd64"
+      "sha256": "87600c14c769c9ee8570a8b5bab2ed76e5303cf36750710345bbe4b0e64e01b6",
+      "size": 13344928,
+      "url": "https://neuron-future.github.io/seenzus-gateway-releases/ota/stable/v0.3.4/87600c14c769c9ee8570a8b5bab2ed76e5303cf36750710345bbe4b0e64e01b6/seenzus-gateway-linux-amd64"
     },
     "linux-arm64": {
-      "sha256": "7b284000d48f02f535d05d327a61ad084758292ccde9050b02f8dae3f5776f45",
-      "size": 13762720,
-      "url": "https://neuron-future.github.io/seenzus-gateway-releases/ota/stable/v0.3.2/7b284000d48f02f535d05d327a61ad084758292ccde9050b02f8dae3f5776f45/seenzus-gateway-linux-arm64"
+      "sha256": "7bf49c8444bd2739d67b5284c6d03397956e4866e63f0b0a28669b13198a8c2e",
+      "size": 14090400,
+      "url": "https://neuron-future.github.io/seenzus-gateway-releases/ota/stable/v0.3.4/7bf49c8444bd2739d67b5284c6d03397956e4866e63f0b0a28669b13198a8c2e/seenzus-gateway-linux-arm64"
     },
     "windows-amd64": {
-      "sha256": "f3b863286b1295f9864d83fa1fa65d13724348e57d57fd6e0b03f3e605d102ed",
-      "size": 13579264,
-      "url": "https://neuron-future.github.io/seenzus-gateway-releases/ota/stable/v0.3.2/f3b863286b1295f9864d83fa1fa65d13724348e57d57fd6e0b03f3e605d102ed/seenzus-gateway-windows-amd64.exe"
+      "sha256": "23b7bdf8e0237b56b6942a99231f20a2410aa32980092e0c99b629a4e7314238",
+      "size": 13883392,
+      "url": "https://neuron-future.github.io/seenzus-gateway-releases/ota/stable/v0.3.4/23b7bdf8e0237b56b6942a99231f20a2410aa32980092e0c99b629a4e7314238/seenzus-gateway-windows-amd64.exe"
     }
   },
-  "version": "0.3.2"
+  "version": "0.3.4"
 }
