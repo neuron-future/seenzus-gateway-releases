@@ -1,0 +1,4 @@
+b4abe26fd318ffc87b0f757044a32c2efd45c19f9b1a0c8d3768693addb54dd5  seenzus-gateway-0.4.0-darwin-arm64.zip
+930588c8a959dbb4f97ea187a484c0734b0357be0a26368e46d8f3bb7f94535a  seenzus-gateway-0.4.0-linux-amd64.zip
+9683284e010407bcc562b8d69241c1901512c7186deca3e135a283caf7b52b26  seenzus-gateway-0.4.0-linux-arm64.zip
+d9ce1c5a7b7d93bbda4034a7e17d7d928ee22be7f4e886fff582d927610b8e56  seenzus-gateway-0.4.0-windows-amd64.zip
